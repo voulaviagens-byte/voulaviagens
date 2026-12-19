@@ -1,6 +1,6 @@
 {
   "name": "voulaviagens",
-  "compatibility_date": "2026-12-01",
+  "compatibility_date": "2026-12-19",
   "assets": {
     "directory": ".",
     "not_found_handling": "single-page-application"
